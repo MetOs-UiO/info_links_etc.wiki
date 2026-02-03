@@ -1,2 +1,0 @@
-# Christine's notes
-
