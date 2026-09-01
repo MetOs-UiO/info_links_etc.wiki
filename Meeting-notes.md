@@ -1,9 +1,5 @@
 # Notes go here:
 
-## 20.01.2026
-
-## 27.01.2026
-
 [Sigma2 documentation for Nird and HPCs](https://documentation.sigma2.no/)
 [python packages on sigma2 machines](https://documentation.sigma2.no/software/userinstallsw/python.html)
 [GEOFAG IT-resources](https://www.mn.uio.no/geo/english/services/it/help/servers/)
