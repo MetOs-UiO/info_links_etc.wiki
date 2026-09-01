@@ -1,6 +1,6 @@
 # Notes go here:
 
-[Sigma2 documentation for Nird and HPCs](https://documentation.sigma2.no/)
+<!--[Sigma2 documentation for Nird and HPCs](https://documentation.sigma2.no/)
 [python packages on sigma2 machines](https://documentation.sigma2.no/software/userinstallsw/python.html)
 [GEOFAG IT-resources](https://www.mn.uio.no/geo/english/services/it/help/servers/)
 
@@ -19,4 +19,4 @@ If you need GUI programs on HPCs add this to your `~/.ssh/config`:
 ForwardX11        yes
 ForwardX11Trusted yes
 ```
-
+-->
